@@ -1,0 +1,4 @@
+101 Sato 80 75
+102 Suzuki 95 90
+103 Takahashi 60 85
+104 Tanaka 70 65
